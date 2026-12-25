@@ -10,6 +10,7 @@ Building interactive chemistry lab simulations & educational web apps with **AI 
 [![Live App](https://img.shields.io/badge/Live_App-Chemistry_Labs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://chemistry-labs-319593953315.europe-west1.run.app)
 [![Short Link](https://img.shields.io/badge/Short_Link-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)](https://ahmednoormk.github.io/chemlab/)
 [![Telegram](https://img.shields.io/badge/Telegram-@S7lpmoz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/S7lpmoz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed_Nour-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-nour-39a005410)
 [![Facebook](https://img.shields.io/badge/Facebook-Ahmed_Nour-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ahmed.nour.230063)
 
 </div>
