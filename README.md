@@ -44,16 +44,30 @@ An Arabic RTL virtual chemistry laboratory built for undergraduate chemistry stu
 - **Curriculum Coverage:** 12 practical labs across 4 years covering organic qualitative analysis, inorganic cation/anion schemes, volumetric titration (acid-base, redox, complexometric), organic synthesis, and physical/kinetics labs.
 - **60fps Canvas Glassware Simulation:** Borosilicate burette with 3D concave meniscus and `0.01 mL` magnifier lens, conical flask with indicator-accurate color transitions (`Ph.Ph`, `M.O`, `E.B.T`, `KMnO₄`), 3D glass reagent bottles, Bunsen burner heating with steam & inner-wall condensation (`52–100°C`), ice bath (`0–5°C`), and side-by-side tube comparison (`T1–T5`).
 - **Procedural Web Audio:** Real-time synthesized lab sound effects (drops, pouring, effervescence fizz, flame roar, glass swirl, and endpoint chime) using the Web Audio API with zero external audio files.
-- **Cloud Backend & Exams:** Node.js 22 + Express deployed on **Google Cloud Run (`europe-west1`)** with **Cloud Firestore Enterprise** for student accounts, automatic lab-state saving, 20-minute timed exams, and per-year leaderboards.
-- **Security:** Salted `scrypt` password hashing, server-signed single-use verification challenges + honeypot, sliding-window IP rate limiting, CSP/HSTS headers, zero-PII public leaderboards, and a protected instructor analytics dashboard.
+- **Cloud Backend, Exams & Privacy:** Node.js 22 + Express on **Google Cloud Run (`europe-west1`)** with **Cloud Firestore Enterprise** for student accounts, automatic lab-state saving, 20-minute timed exams, spoiler-free result sharing, and per-year leaderboards with a 1-click privacy opt-out.
+- **Security:** Salted `scrypt` password hashing, signed `HttpOnly` session cookies, server-signed single-use anti-bot verification challenges + honeypot, IP rate limiting, CSP/HSTS headers, zero-PII public leaderboards, and a protected instructor analytics dashboard.
 - **Mobile-First UX:** Direct-to-Year dashboard, Explore Other Labs mode, Dark Mode studio theme, 3-level font scaling, endpoint haptic feedback toggle, and native mobile Back (`popstate`) support.
+
+### System Architecture
+
+```mermaid
+flowchart LR
+    U["Student Browser (Mobile / Desktop)<br/>60fps HTML5 Canvas + Web Audio"] -->|HTTPS + Signed HttpOnly Cookie| CR["Google Cloud Run (europe-west1)<br/>Node.js 22 + Express Security Layer"]
+    CR --> FS[("Cloud Firestore Enterprise<br/>students · lab_states · exam_attempts · leaderboards")]
+    GH["GitHub Pages Portal<br/>ahmednoormk.github.io/chemlab"] -.->|Instant Redirect| CR
+```
+
+### Real Issues Caught & Fixed While Directing AI
+- **Chemistry Accuracy:** Caught and corrected unrealistic titration overshoot colors (`E.B.T` turning hot pink instead of deep blue, `KMnO₄` burette liquid color, and premature indicator tinting before indicator addition).
+- **Student Privacy:** Added an opt-out toggle in student profiles so students who prefer not to display their names on public per-year leaderboards stay hidden while keeping their private exam history.
+- **Mobile Contrast & Security:** Audited Dark Mode canvas readability across all 12 labs on mobile viewports, hardened password storage with salted `scrypt`, and bound student API requests to signed `HttpOnly` cookies.
 
 ---
 
 ## How I Build
 
 - **Domain, Product & QA (My Role):** As an undergraduate chemistry student, I own the 4-year curriculum structure, reaction logic, indicator color accuracy, UI/UX direction, and end-to-end mobile testing across every experiment.
-- **AI-Assisted Engineering:** I direct modern AI coding agents (**Google Antigravity**, **Gemini**, **OpenAI Codex**) through iterative architecture, HTML5 Canvas simulation, Web Audio synthesis, security hardening, and **Google Cloud** deployment — focusing on real-world usability rather than theory.
+- **AI-Assisted Engineering:** I direct modern AI coding agents (**Google Antigravity**, **Gemini**, **OpenAI Codex**) through iterative architecture, HTML5 Canvas simulation, Web Audio synthesis, security hardening, and **Google Cloud** deployment.
 
 ---
 
@@ -64,7 +78,7 @@ An Arabic RTL virtual chemistry laboratory built for undergraduate chemistry stu
 | **AI Coding Agents** | Google Antigravity, Gemini, OpenAI Codex |
 | **Frontend & Simulation** | HTML5 Canvas, JavaScript, Tailwind CSS, Web Audio API |
 | **Backend & Cloud** | Node.js 22, Express, Google Cloud Run (`europe-west1`), Cloud Firestore |
-| **Security** | `scrypt` hashing, HMAC-signed sessions & anti-bot challenges, CSP/HSTS, rate limiting |
+| **Security** | `scrypt` hashing, HMAC-signed `HttpOnly` cookies & anti-bot challenges, CSP/HSTS, rate limiting |
 | **Hosting & Source** | Google Cloud Run, GitHub, GitHub Pages |
 
 ---
@@ -75,3 +89,4 @@ An Arabic RTL virtual chemistry laboratory built for undergraduate chemistry stu
 |---|---|---|
 | `chemistry` | Private | Chemistry Practical Labs full-stack web application |
 | [`chemlab`](https://github.com/Ahmednoormk/chemlab) | Public | GitHub Pages redirect portal ([ahmednoormk.github.io/chemlab](https://ahmednoormk.github.io/chemlab/)) |
+| [`arabic-chemistry-lab-glossary`](https://github.com/Ahmednoormk/arabic-chemistry-lab-glossary) | Public | Open-source Arabic–English undergraduate chemistry lab glossary (glassware, indicators & reagents) |
