@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/avatar.png" width="132" height="132" alt="Ahmed Noor" />
+
 # 👋 Hi, I'm Ahmed Noor (`@S7lpmoz`)
 ### Chemistry Student & AI-Assisted App Builder · Egypt 🇪🇬
 
@@ -60,3 +62,4 @@ I am a **chemistry student** who builds practical educational apps with the help
 <div align="center">
   <sub>Learning, building with AI tools, and eager to join and learn from Google Developer communities · Telegram: <a href="https://t.me/S7lpmoz">@S7lpmoz</a></sub>
 </div>
+
