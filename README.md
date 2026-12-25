@@ -4,50 +4,69 @@
 
 # Ahmed Noor
 
-Chemistry student · Egypt  
-Building practical chemistry web tools using AI coding assistants.
+Chemistry Student · Egypt  
+Designing and building interactive chemistry lab tools using AI coding assistants and Google Cloud.
 
 [![Live App](https://img.shields.io/badge/Live_App-Chemistry_Labs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://chemistry-labs-319593953315.europe-west1.run.app)
-[![Portal](https://img.shields.io/badge/Quick_Link-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)](https://ahmednoormk.github.io/chemlab/)
+[![Short Link](https://img.shields.io/badge/Short_Link-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)](https://ahmednoormk.github.io/chemlab/)
 [![Telegram](https://img.shields.io/badge/Telegram-@S7lpmoz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/S7lpmoz)
 
 </div>
 
 ---
 
-## Chemistry Practical Labs (`معامل الكيمياء العملية`)
+## Selected Project — Chemistry Practical Labs (`معامل الكيمياء العملية`)
 
-- **Live:** https://chemistry-labs-319593953315.europe-west1.run.app *(Guest Mode enabled)*
-- **Short Link:** https://ahmednoormk.github.io/chemlab/
-- **Source Code:** Private repository
+An Arabic RTL virtual chemistry laboratory built for undergraduate chemistry students across **4 academic years (8 terms · 12 practical labs)** to practice lab procedures before practical exams.
 
-Arabic RTL web simulator covering 4 academic years (8 terms, 12 practical labs) for undergraduate chemistry students.
+- **Live Platform:** https://chemistry-labs-319593953315.europe-west1.run.app
+- **Short Portal:** https://ahmednoormk.github.io/chemlab/
+- **Source Code:** Kept in a private repository (`Ahmednoormk/chemistry`); the full live app is open to test.
 
-### What's inside
-- **Titration & Qualitative Analysis:** HTML5 Canvas burette (0.01 mL lens), conical flask color transitions (`Ph.Ph`, `M.O`, `E.B.T`, `KMnO₄`), 3D glass reagent bottles, Bunsen burner heating, ice bath, and 5-tube rack comparison (`T1–T5`).
-- **Audio & Mobile UI:** Web Audio lab sounds, Dark Mode, adjustable font size, endpoint vibration, and mobile Back navigation.
-- **Backend & Exams:** Node.js + Express on Google Cloud Run (`europe-west1`) with Cloud Firestore for student accounts, saved progress, 20-minute timed exams, and per-year leaderboards.
+<p align="center">
+  <img src="./assets/preview_dashboard.png" width="230" alt="Year Dashboard (Dark Mode)" />
+  &nbsp;&nbsp;
+  <img src="./assets/preview_titration.png" width="230" alt="Titration Burette & Meniscus Lens" />
+  &nbsp;&nbsp;
+  <img src="./assets/preview_organic.png" width="230" alt="Organic Chemistry Lab (Dark Mode)" />
+</p>
 
-### How it was built
-- **My work:** Chemistry curriculum structure, reaction logic, indicator colors, UI/UX direction, and mobile testing.
-- **AI tools:** Code implementation, Canvas/Web Audio simulation, and Google Cloud deployment built with AI coding assistants (Google Antigravity / Gemini).
+### How to Try It
+1. Open the [live app](https://chemistry-labs-319593953315.europe-west1.run.app) (or via [ahmednoormk.github.io/chemlab](https://ahmednoormk.github.io/chemlab/)).
+2. Tap **`الدخول كزائر`** (Guest Mode) for immediate access — or create a student account with name, phone number, and academic year.
+3. Choose a lab to run qualitative tests (`T1–T5`), pour reagents, heat samples on the Bunsen burner, titrate drop-by-drop to the endpoint, or take a 20-minute timed practical exam.
+
+### Key Capabilities
+- **Curriculum Coverage:** 12 practical labs across 4 years covering organic qualitative analysis, inorganic cation/anion schemes, volumetric titration (acid-base, redox, complexometric), organic synthesis, and physical/kinetics labs.
+- **60fps Canvas Glassware Simulation:** Borosilicate burette with 3D concave meniscus and `0.01 mL` magnifier lens, conical flask with indicator-accurate color transitions (`Ph.Ph`, `M.O`, `E.B.T`, `KMnO₄`), 3D glass reagent bottles, Bunsen burner heating with steam & inner-wall condensation (`52–100°C`), ice bath (`0–5°C`), and side-by-side tube comparison (`T1–T5`).
+- **Procedural Web Audio:** Real-time synthesized lab audio (drops, pouring, effervescence fizz, flame roar, glass swirl, and endpoint chime) using the Web Audio API with zero external audio files.
+- **Cloud Backend & Exams:** Node.js 22 + Express deployed on **Google Cloud Run (`europe-west1`)** with **Cloud Firestore Enterprise** for student accounts, automatic lab-state saving, 20-minute timed exams, and per-year leaderboards.
+- **Security:** Salted `scrypt` password hashing, server-signed single-use verification challenges + honeypot, sliding-window IP rate limiting, CSP/HSTS headers, zero-PII public leaderboards, and a protected instructor analytics dashboard.
+- **Mobile-First UX:** Direct-to-Year dashboard, Explore Other Labs mode, Dark Mode studio theme, 3-level font scaling, endpoint haptic feedback toggle, and native mobile Back (`popstate`) support.
+
+---
+
+## How I Work
+
+- **Domain & Product (My Role):** I am an undergraduate chemistry student. I define the 4-year curriculum structure, reaction schemes, indicator color accuracy, UI/UX direction, and run hands-on mobile testing on every experiment.
+- **Implementation (AI-Assisted):** Code architecture, HTML5 Canvas glassware rendering, Web Audio synthesis, security hardening, and Google Cloud deployment are built iteratively using AI coding tools (**Google Antigravity / Gemini**).
 
 ---
 
 ## Stack
 
-![AI Coding Tools](https://img.shields.io/badge/AI_Coding_Tools-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Google Cloud Run](https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![HTML5 Canvas](https://img.shields.io/badge/HTML5_Canvas-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+| Area | Tools |
+|---|---|
+| **Frontend & Simulation** | HTML5 Canvas, JavaScript, Tailwind CSS, Web Audio API |
+| **Backend & Cloud** | Node.js 22, Express, Google Cloud Run (`europe-west1`), Cloud Firestore |
+| **Security** | `scrypt` password hashing, HMAC-signed sessions & anti-bot challenges, CSP/HSTS, rate limiting |
+| **Development Workflow** | AI-assisted coding (Google Antigravity / Gemini), GitHub, GitHub Pages |
 
 ---
 
 ## Repositories
 
-| Repo | Visibility | Notes |
+| Repository | Visibility | Description |
 |---|---|---|
-| `chemistry` | Private | Chemistry Practical Labs app |
-| [`chemlab`](https://github.com/Ahmednoormk/chemlab) | Public | GitHub Pages redirect to the live app |
+| `chemistry` | Private | Chemistry Practical Labs full-stack web application |
+| [`chemlab`](https://github.com/Ahmednoormk/chemlab) | Public | GitHub Pages redirect portal ([ahmednoormk.github.io/chemlab](https://ahmednoormk.github.io/chemlab/)) |
